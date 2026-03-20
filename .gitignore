@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+.venv
+# Logs
+*.log
+logs/
+
+# dbt
+clickhouse_dbt_project/target/
